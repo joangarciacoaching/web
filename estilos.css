@@ -31,11 +31,11 @@ p{margin-bottom:16px}
 /* ---------- La carta (portada) ---------- */
 .carta{padding:24px 20px 72px}
 .carta h2{margin-top:72px}
-.autor{display:flex;gap:16px;align-items:center;margin-bottom:36px}
-.autor .cara{flex:0 0 64px;height:64px;border-radius:50%;background:var(--card);border:1px solid var(--borde);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:var(--rojo);overflow:hidden}
+.autor{display:flex;gap:28px;align-items:center;margin-bottom:48px}
+.autor .cara{flex:0 0 120px;height:120px;border-radius:50%;background:var(--rojo);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:var(--rojo);overflow:hidden}
 .autor .cara img{width:100%;height:100%;object-fit:cover}
-.autor b{display:block;font-size:18px}
-.autor span{font-size:16px;color:var(--gris)}
+.autor b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.autor span{font-size:18px;color:var(--gris)}
 .texto{margin:64px 0 24px}
 .carta h2 + .texto{margin-top:0}
 .texto p{font-size:19px;color:var(--suave);margin-bottom:22px}
@@ -97,7 +97,76 @@ p{margin-bottom:16px}
 @media (max-width:560px){
   .cabecera .contenedor{height:56px}
   .carta{padding-top:8px}
-  .autor{margin-bottom:24px}
-  .autor .cara{flex-basis:52px;height:52px;font-size:17px}
+  .autor{margin-bottom:28px;gap:18px}
+  .autor .cara{flex-basis:96px;height:96px}
+  .autor b{font-size:21px}
+  .autor span{font-size:16px}
   .entradilla{margin-bottom:22px}
+}
+
+/* Todo centrado (28/11, Joan): foto grande arriba, nombre debajo, y el resto en orden */
+.carta{text-align:center}
+.autor{flex-direction:column;gap:18px;margin-bottom:40px}
+.autor .cara{flex:0 0 auto;width:200px;height:200px}
+.autor b{font-size:28px}
+.beneficios{display:inline-flex;text-align:left;margin-left:auto;margin-right:auto}
+.acepto{justify-content:center;text-align:left}
+.suscribir{margin:0 auto}
+@media (max-width:560px){
+  .autor{gap:14px;margin-bottom:28px}
+  .autor .cara{width:160px;height:160px}
+  .autor b{font-size:24px}
+}
+.cabecera .contenedor{justify-content:center}
+.pie .contenedor{justify-content:center;text-align:center}
+@media (max-width:560px){.autor .cara{width:140px;height:140px}.autor{margin-bottom:22px}}
+/* Como la web de Coach Joseca: nombre grande arriba, foto debajo, sin logo aparte */
+.carta{padding-top:48px}
+.autor .nombre{font-size:clamp(30px,5vw,40px);font-weight:900;letter-spacing:-.03em;line-height:1.1;margin:0;color:var(--texto)}
+@media (max-width:560px){
+  .carta{padding-top:28px}
+  .autor{gap:16px;margin-bottom:22px}
+  .autor .cara{width:128px;height:128px}
+}
+@media (max-width:560px){
+  .carta{padding-top:18px}
+  .autor{gap:12px;margin-bottom:18px}
+  .autor .cara{width:116px;height:116px}
+  .autor .nombre{font-size:28px}
+}
+@media (max-width:560px){
+  h1{font-size:31px;margin-bottom:14px}
+  .entradilla{font-size:17px;line-height:1.5;margin-bottom:18px}
+}
+/* Botón de WhatsApp (como el enlace de Instagram) */
+.contacto p{margin-bottom:14px}
+.boton-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--borde);background:var(--card);color:var(--texto);border-radius:12px;padding:16px 26px;font-weight:800;font-size:17px;text-decoration:none;transition:border-color .15s}
+.boton-wa:hover{border-color:#25d366}
+.boton-wa svg{width:22px;height:22px;fill:#25d366}
+.autor .cara{width:220px;height:220px}
+@media (max-width:560px){.autor .cara{width:124px;height:124px}}
+/* Tres ideas en la entradilla, una por línea */
+.ideas p{margin:0 0 6px}
+.ideas p:last-child{margin-bottom:0}
+.ideas{margin-bottom:26px}
+.portada-nota,.carta > .nota{margin-top:12px}
+/* Aparición suave al bajar (como coach-joseca.com) */
+.aparece{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.aparece.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.aparece{opacity:1;transform:none;transition:none}}
+.ideas .que-trae{margin-top:16px;font-size:15px;color:var(--gris);line-height:1.5}
+/* Página de gracias centrada, a juego con la portada */
+.centrado{text-align:center;padding-top:28px}
+.centrado .pasos{text-align:left}
+.centrado .fila-botones{justify-content:center}
+.centrado .contacto{margin-top:36px}
+@media (max-width:560px){
+  .carta{padding-top:14px}
+  .autor{gap:10px;margin-bottom:14px}
+  .autor .cara{width:104px;height:104px}
+  .autor .nombre{font-size:24px}
+  .ideas{margin-bottom:18px}
+  .ideas p{margin-bottom:4px}
+  .ideas .que-trae{margin-top:10px;font-size:14px}
+  h1{font-size:29px;margin-bottom:12px}
 }
