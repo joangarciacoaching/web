@@ -181,3 +181,6 @@ p{margin-bottom:16px}
 .ideas b,.texto b{color:var(--texto);font-weight:800}
 .beneficios li{font-weight:500;color:var(--suave)}
 .beneficios li b{color:var(--texto);font-weight:800}
+/* Menos hueco encima de «Antes de apuntarte» (29/11) */
+.carta h2{margin-top:56px}
+@media (max-width:560px){.carta h2{margin-top:44px}}
