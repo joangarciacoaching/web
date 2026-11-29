@@ -172,3 +172,8 @@ p{margin-bottom:16px}
 }
 /* Beneficios con flecha en vez de tic (29/11) */
 .beneficios li::before{content:"→";color:var(--rojo);font-weight:900}
+/* La portada también entra con fundido al abrir la web (29/11) */
+@keyframes entra{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.entra{animation:entra .8s ease both}
+.entra.e2{animation-delay:.15s}.entra.e3{animation-delay:.3s}.entra.e4{animation-delay:.45s}
+@media (prefers-reduced-motion:reduce){.entra{animation:none}}
