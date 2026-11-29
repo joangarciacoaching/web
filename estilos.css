@@ -184,3 +184,7 @@ p{margin-bottom:16px}
 /* Menos hueco encima de «Antes de apuntarte» (29/11) */
 .carta h2{margin-top:56px}
 @media (max-width:560px){.carta h2{margin-top:44px}}
+/* Mismo hueco entre el primer formulario y la carta (29/11) */
+.texto{margin-top:56px}
+.carta h2 + .texto{margin-top:0}
+@media (max-width:560px){.texto{margin-top:44px}.carta h2 + .texto{margin-top:0}}
