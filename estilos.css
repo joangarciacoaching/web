@@ -188,3 +188,6 @@ p{margin-bottom:16px}
 .texto{margin-top:56px}
 .carta h2 + .texto{margin-top:0}
 @media (max-width:560px){.texto{margin-top:44px}.carta h2 + .texto{margin-top:0}}
+/* Antes y ahora de Joan (29/11) */
+.antes-ahora{margin:8px 0 26px}
+.antes-ahora img{width:100%;height:auto;border-radius:14px}
