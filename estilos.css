@@ -177,3 +177,7 @@ p{margin-bottom:16px}
 .entra{animation:entra .8s ease both}
 .entra.e2{animation-delay:.15s}.entra.e3{animation-delay:.3s}.entra.e4{animation-delay:.45s}
 @media (prefers-reduced-motion:reduce){.entra{animation:none}}
+/* Negritas estratégicas (29/11): el texto normal en gris claro, solo las palabras clave en blanco y negrita */
+.ideas b,.texto b{color:var(--texto);font-weight:800}
+.beneficios li{font-weight:500;color:var(--suave)}
+.beneficios li b{color:var(--texto);font-weight:800}
