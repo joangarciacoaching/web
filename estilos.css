@@ -170,3 +170,5 @@ p{margin-bottom:16px}
   .ideas .que-trae{margin-top:10px;font-size:14px}
   h1{font-size:29px;margin-bottom:12px}
 }
+/* Beneficios con flecha en vez de tic (29/11) */
+.beneficios li::before{content:"→";color:var(--rojo);font-weight:900}
