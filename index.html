@@ -91,6 +91,15 @@
       </div>
       <p class="aparece">Eso es lo que te cuento cada mañana.</p>
     </div>
+      <form class="suscribir aparece" name="newsletter" data-origen="historia" novalidate>
+        <div class="campos">
+          <input type="text" name="first_name" autocomplete="given-name" placeholder="Tu nombre" aria-label="Tu nombre" required>
+          <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="Tu mejor email" aria-label="Tu mejor email" required>
+        </div>
+        <button class="boton" type="submit">Suscribirme gratis →</button>
+        <label class="acepto"><input type="checkbox" name="consentimiento" value="si" required><span>Acepto recibir el correo diario de Joan García y la <a href="/privacidad/" target="_blank">política de privacidad</a>.</span></label>
+        <p class="mensaje-form" role="status" aria-live="polite"></p>
+      </form>
 
     <!-- CASOS: Sergi y Hugo -->
     <h2 class="aparece">No solo me funcionó a mí</h2>
