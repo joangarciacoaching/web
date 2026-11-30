@@ -197,3 +197,10 @@ p{margin-bottom:16px}
 .antes-ahora img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:12px;display:block}
 .antes-ahora figcaption{margin-top:10px;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--gris)}
 .antes-ahora figcaption.ahora{color:var(--rojo)}
+/* Casos de éxito (30/11) */
+.caso{margin-bottom:44px}
+.caso:last-child{margin-bottom:0}
+.caso-quien{color:var(--gris)!important;font-size:16px!important;margin-bottom:10px!important}
+.caso-quien b{font-size:20px;color:var(--texto)}
+.antes-ahora figcaption small{display:block;font-size:14px;font-weight:600;color:var(--gris);margin-top:2px;letter-spacing:0}
+.caso blockquote{margin:0;padding:16px 18px;border-left:3px solid var(--rojo);background:var(--card);border-radius:0 12px 12px 0;text-align:left;font-size:17px;line-height:1.55;color:var(--texto);font-style:italic}
